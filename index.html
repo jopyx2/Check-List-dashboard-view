@@ -306,8 +306,8 @@ footer { text-align: center; color: var(--muted); font-size: 12px; padding-botto
 <div id="page-top"></div>
 <header>
   <h1>미국주식 시장환경 Check</h1>
-  <div class="updated">마지막 갱신 시각: 2026-12-20 01:26:29</div>
-  <div class="health ok">데이터 상태: 12/12개 지표 정상 수집</div>
+  <div class="updated">마지막 갱신 시각: 2026-12-20 23:43:27</div>
+  <div class="health warn">데이터 상태: 10/12개 지표 정상 수집</div>
 </header>
 <main>
   
@@ -484,7 +484,10 @@ footer { text-align: center; color: var(--muted); font-size: 12px; padding-botto
     <section id="sec-breadth">
       <h2>시장 폭 (Breadth)</h2>
       <div class="section-desc">S&amp;P500 종목 중 이동평균선을 상회하는 비율 + 지수 자체의 200주선 대비 위치 — 상승 참여도와 장기 저점 여부를 참고하는 영역입니다.</div>
-      
+      <div class="banner banner-error" style="margin-bottom:16px;">Breadth 계산 실패 — barchart.com 페이지 로딩 실패(봇 차단 또는 접속 오류): Page.wait_for_selector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator(&quot;text=Percentage Of Large Cap Stocks&quot;) to be visible
+</div>
       <div class="cards">
     <div class="card" id="card-breadth-50" style="border-left-color:#9ca3af;">
       <div class="card-header">
